@@ -1,0 +1,255 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    <link rel="stylesheet" href="/css/main.min.css" />
+    <title>Блог — ОСТАВА СТО</title>
+  </head>
+  <body>
+    <header class="header">
+  <div class="header__wrapper">
+    <div class="header__left">
+      <div class="header__logo">
+        <a href="/">
+          <img src="img/header/logo.png" alt="" />
+        </a>
+      </div>
+      <div class="header__sub">
+        <p>
+          Специализированный <br />
+          автосервис
+        </p>
+      </div>
+    </div>
+    <div class="header__right">
+      <div class="header__adress">
+        <div class="header__metro">
+          <img src="img/header/m.png" alt="" />
+          <p>Метро</p>
+        </div>
+        <div class="header__geo">
+          <img src="img/header/geo.png" alt="" />
+          <p>Проспект Ленина, 20</p>
+        </div>
+      </div>
+      <div class="header__callback">
+        <div class="header__link">
+          <a href="tel:88120000000">8 (812) 000-00-00</a>
+        </div>
+        <button class="header__callmodal" data-modal-target="callbackModal">
+          <img src="img/header/call.png" alt="" />
+          <p>Заказать обратный звонок</p>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="header__nav">
+    <ul class="header__nav-list">
+      <li><a href="/">Главная</a></li>
+      <li><a href="/pages/services/">Услуги</a></li>
+      <li><a href="/pages/brands/">МАРКИ АВТО</a></li>
+      <li><a href="/pages/contacts/">Контакты</a></li>
+      <li><a href="/pages/vacancies/">ВАКАНСИИ</a></li>
+      <li><a href="/pages/blog/">БЛОГ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="header-mb">
+  <div class="header-mb__wrapper">
+    <div class="header-mb__top">
+      <div class="header-mb__left">
+        <div class="header-mb__logo">
+          <a href="/">
+            <img src="img/header/logo-mb.png" alt="" />
+          </a>
+        </div>
+        <div class="header-mb__sub">
+          <p>
+            Специализированный <br />
+            автосервис
+          </p>
+        </div>
+      </div>
+      <div class="header-mb__right">
+        <div class="header-mb__callback">
+          <button
+            class="header-mb__callmodal"
+            data-modal-target="callbackModal"
+          >
+            <img src="img/header/call.png" alt="" />
+            <p>Заказать обратный звонок</p>
+          </button>
+        </div>
+        <div class="header-mb__burger" id="burgerToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <div class="header-mb__bottom">
+      <div class="header-mb__adress">
+        <div class="header-mb__metro">
+          <img src="img/header/m.png" alt="" />
+          <p>Метро</p>
+        </div>
+        <div class="header-mb__link">
+          <a href="tel:88120000000">8 (812) 000-00-00</a>
+        </div>
+        <div class="header-mb__geo">
+          <img src="img/header/geo.png" alt="" />
+          <p>Проспект Ленина, 20</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="header-mb__dropdown" id="burgerMenu">
+    <ul class="header-mb__menu-list">
+      <li><a href="/">Главная</a></li>
+      <li><a href="/pages/services/">Услуги</a></li>
+      <li><a href="/pages/brands/">МАРКИ АВТО</a></li>
+      <li><a href="/pages/contacts/">Контакты</a></li>
+      <li><a href="/pages/vacancies/">ВАКАНСИИ</a></li>
+      <li><a href="/pages/blog/">БЛОГ</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+    <main class="page">
+      <section class="page__content">
+        <div class="container">
+          <h1>Блог</h1>
+          <p>Заглушка страницы. Здесь позже будут новости и полезные статьи.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="footer__wrapper">
+      <div class="footer__left">
+        <div class="footer__logo">
+          <a href="#">
+            <img src="img/header/logo-mb.png" alt="" />
+          </a>
+        </div>
+        <div class="footer__sub">
+          <p>
+            Специализированный <br />
+            автосервис
+          </p>
+        </div>
+      </div>
+      <div class="footer__right">
+        <p>
+          © 2024 / Все права защищены <br />
+          Не является публичной офертой
+        </p>
+        <div class="footer__social">
+          <p>Мы в соц. сетях: <br> Карта сайта</p>
+          <img src="img/footer/vk.png" alt="" />
+          <img src="img/footer/youtube.png" alt="" />
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <div
+  class="modal-overlay"
+  id="callbackModal"
+  aria-hidden="true"
+  role="dialog"
+  aria-modal="true"
+>
+  <div class="modal-callback">
+    <button
+      class="modal-callback__close"
+      data-modal-close
+      aria-label="Закрыть окно"
+    >
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M18 6L6 18M6 6L18 18"
+          stroke="#ffffff"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <div class="modal-callback__decor">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M50 15C52.5 15 54.5 13 54.5 10.5V5.5C54.5 3 52.5 1 50 1C47.5 1 45.5 3 45.5 5.5V10.5C45.5 13 47.5 15 50 15ZM85 50C85 47.5 87 45.5 89.5 45.5H94.5C97 45.5 99 47.5 99 50C99 52.5 97 54.5 94.5 54.5H89.5C87 54.5 85 52.5 85 50ZM50 85C47.5 85 45.5 87 45.5 89.5V94.5C45.5 97 47.5 99 50 99C52.5 99 54.5 97 54.5 94.5V89.5C54.5 87 52.5 85 50 85ZM15 50C15 52.5 13 54.5 10.5 54.5H5.5C3 54.5 1 52.5 1 50C1 47.5 3 45.5 5.5 45.5H10.5C13 45.5 15 47.5 15 50ZM74.7 25.3C73 27 73 29.8 74.7 31.5C76.4 33.2 79.2 33.2 80.9 31.5L84.4 28C86.1 26.3 86.1 23.5 84.4 21.8C82.7 20.1 79.9 20.1 78.2 21.8L74.7 25.3ZM25.3 74.7C27 73 29.8 73 31.5 74.7C33.2 76.4 33.2 79.2 31.5 80.9L28 84.4C26.3 86.1 23.5 86.1 21.8 84.4C20.1 82.7 20.1 79.9 21.8 78.2L25.3 74.7ZM25.3 25.3L21.8 28C20.1 29.7 20.1 32.5 21.8 34.2C23.5 35.9 26.3 35.9 28 34.2L31.5 30.7C33.2 29 33.2 26.2 31.5 24.5C29.8 22.8 27 22.8 25.3 24.5H25.3ZM74.7 74.7L78.2 78.2C79.9 79.9 82.7 79.9 84.4 78.2C86.1 76.5 86.1 73.7 84.4 72L80.9 68.5C79.2 66.8 76.4 66.8 74.7 68.5C73 70.2 73 73 74.7 74.7V74.7ZM50 30C39 30 30 39 30 50C30 61 39 70 50 70C61 70 70 61 70 50C70 39 61 30 50 30ZM50 62C43.4 62 38 56.6 38 50C38 43.4 43.4 38 50 38C56.6 38 62 43.4 62 50C62 56.6 56.6 62 50 62Z"
+          fill="rgba(0, 240, 255, 0.15)"
+        />
+      </svg>
+    </div>
+
+    <div class="modal-callback__content">
+      <h2 class="modal-callback__title">Записаться на СТО</h2>
+
+      <form class="modal-callback__form" data-modal-form novalidate>
+        <label class="modal-callback__label">
+          <span class="modal-callback__label-text">ВВЕДИТЕ ТЕЛЕФОН</span>
+          <input
+            type="tel"
+            class="modal-callback__input"
+            data-modal-phone
+            placeholder="+7 (___) ___ - __ - __"
+            autocomplete="tel"
+            inputmode="numeric"
+            required
+          />
+          <span class="modal-callback__error">Номер введен некорректно</span>
+        </label>
+
+        <label class="modal-callback__label">
+          <span class="modal-callback__label-text">ВЫБЕРИТЕ МАРКУ</span>
+          <div class="modal-callback__select-wrapper">
+            <select class="modal-callback__select" name="car_brand">
+              <option value="Другое" selected>Другое</option>
+              <option value="Audi">Audi</option>
+              <option value="BMW">BMW</option>
+              <option value="Mercedes">Mercedes</option>
+              <option value="Lexus">Lexus</option>
+            </select>
+          </div>
+        </label>
+
+        <button type="submit" class="modal-callback__submit">
+          ЗАПИСАТЬСЯ СЕЙЧАС
+        </button>
+      </form>
+
+      <div class="modal-callback__success" data-modal-success>
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M20 6L9 17L4 12"
+            stroke="#1af8ed"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <p>
+          Заявка успешно отправлена!<br />Мы свяжемся с вами в ближайшее время.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="/js/mask.min.js"></script>
+    <script src="/js/main.min.js"></script>
+  </body>
+</html>

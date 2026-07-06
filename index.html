@@ -1,0 +1,2418 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.min.css" />
+
+    <title>car service</title>
+  </head>
+  <body>
+    <svg style="display: none"></svg>
+    <header class="header">
+  <div class="header__wrapper">
+    <div class="header__left">
+      <div class="header__logo">
+        <a href="/">
+          <img src="img/header/logo.png" alt="" />
+        </a>
+      </div>
+      <div class="header__sub">
+        <p>
+          Специализированный <br />
+          автосервис
+        </p>
+      </div>
+    </div>
+    <div class="header__right">
+      <div class="header__adress">
+        <div class="header__metro">
+          <img src="img/header/m.png" alt="" />
+          <p>Метро</p>
+        </div>
+        <div class="header__geo">
+          <img src="img/header/geo.png" alt="" />
+          <p>Проспект Ленина, 20</p>
+        </div>
+      </div>
+      <div class="header__callback">
+        <div class="header__link">
+          <a href="tel:88120000000">8 (812) 000-00-00</a>
+        </div>
+        <button class="header__callmodal" data-modal-target="callbackModal">
+          <img src="img/header/call.png" alt="" />
+          <p>Заказать обратный звонок</p>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="header__nav">
+    <ul class="header__nav-list">
+      <li><a href="/">Главная</a></li>
+      <li><a href="/pages/services/">Услуги</a></li>
+      <li><a href="/pages/brands/">МАРКИ АВТО</a></li>
+      <li><a href="/pages/contacts/">Контакты</a></li>
+      <li><a href="/pages/vacancies/">ВАКАНСИИ</a></li>
+      <li><a href="/pages/blog/">БЛОГ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="header-mb">
+  <div class="header-mb__wrapper">
+    <div class="header-mb__top">
+      <div class="header-mb__left">
+        <div class="header-mb__logo">
+          <a href="/">
+            <img src="img/header/logo-mb.png" alt="" />
+          </a>
+        </div>
+        <div class="header-mb__sub">
+          <p>
+            Специализированный <br />
+            автосервис
+          </p>
+        </div>
+      </div>
+      <div class="header-mb__right">
+        <div class="header-mb__callback">
+          <button
+            class="header-mb__callmodal"
+            data-modal-target="callbackModal"
+          >
+            <img src="img/header/call.png" alt="" />
+            <p>Заказать обратный звонок</p>
+          </button>
+        </div>
+        <div class="header-mb__burger" id="burgerToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <div class="header-mb__bottom">
+      <div class="header-mb__adress">
+        <div class="header-mb__metro">
+          <img src="img/header/m.png" alt="" />
+          <p>Метро</p>
+        </div>
+        <div class="header-mb__link">
+          <a href="tel:88120000000">8 (812) 000-00-00</a>
+        </div>
+        <div class="header-mb__geo">
+          <img src="img/header/geo.png" alt="" />
+          <p>Проспект Ленина, 20</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="header-mb__dropdown" id="burgerMenu">
+    <ul class="header-mb__menu-list">
+      <li><a href="/">Главная</a></li>
+      <li><a href="/pages/services/">Услуги</a></li>
+      <li><a href="/pages/brands/">МАРКИ АВТО</a></li>
+      <li><a href="/pages/contacts/">Контакты</a></li>
+      <li><a href="/pages/vacancies/">ВАКАНСИИ</a></li>
+      <li><a href="/pages/blog/">БЛОГ</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+    <main>
+      <section class="hero">
+  <div class="container">
+    <div class="hero__wrapper">
+      <div class="hero__content" data-anim="fade-right">
+        <h1 class="hero__title">
+          <span>РЕМОНТ</span> <br />
+          в Санкт-Петербурге
+        </h1>
+        <p class="hero__text">
+          Выполняем ТО, диагностику, чип тюнинг, ремонт двигателей, кузовной
+          ремонт и пр.
+        </p>
+      </div>
+
+      <div class="hero__features" data-anim="fade-left">
+        <ul class="hero__list">
+          <li>
+            <img src="img/hero/list-1.png" alt="" />
+            <p>
+              Диагностика подвески <br />
+              <span>бесплатно</span>
+            </p>
+          </li>
+          <li>
+            <img src="img/hero/list-2.png" alt="" />
+            <p>
+              Компьютерная <br />
+              диагностика <span>499р.</span>
+            </p>
+          </li>
+          <li>
+            <img src="img/hero/list-3.png" alt="" />
+            <p>Замена масла <span>499р.</span></p>
+          </li>
+        </ul>
+
+        <div class="hero__button">
+          <a href="#" class="hero__link" data-modal-target="callbackModal">ЗАПИСАТЬСЯ СЕЙЧАС</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-mb__wrapper">
+      <div class="hero-mb__content">
+        <h1 class="hero-mb__title">
+          <span>РЕМОНТ</span> <br />
+          в Санкт-Петербурге
+        </h1>
+        <p class="hero-mb__text">
+          Выполняем ТО, диагностику, чип тюнинг, </br> ремонт двигателей, кузовной
+          ремонт и пр.
+        </p>
+      </div>
+      <div class="hero-mb__features">
+          <ul class="hero-mb__list">
+            <li>
+                <img src="img/hero/list-1.png" alt="" />
+                <p>
+                Диагностика подвески <br />
+                <span>бесплатно</span>
+                </p>
+            </li>
+            <li>
+                <img src="img/hero/list-2.png" alt="" />
+                <p>
+                Компьютерная <br />
+                диагностика <span>499р.</span>
+                </p>
+            </li>
+            <li>
+                <img src="img/hero/list-3.png" alt="" />
+                <p>Замена масла <span>499р.</span></p>
+            </li>
+          </ul>
+  
+          <div class="hero-mb__button">
+            <a href="#" class="hero-mb__link" data-modal-target="callbackModal">ЗАПИСАТЬСЯ СЕЙЧАС</a>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="car-service">
+  <div class="container car-service__container" data-anim="fade-up">
+    <h2 class="car-service__title">
+      Профессиональный <br />
+      автосервис
+    </h2>
+    <div class="car-service__slider-wrapper" data-slider data-anim="fade-up">
+      <div class="car-service__viewport">
+        <div class="car-service__track">
+          <div class="car-service__slide">
+            <img
+              src="img/car-service/slide.png"
+              alt="Ремонт Ауди на подъемнике"
+            />
+          </div>
+          <div class="car-service__slide">
+            <img src="img/car-service/slide.png" alt="Диагностика автомобиля" />
+          </div>
+          <div class="car-service__slide">
+            <img src="img/car-service/slide.png" alt="Обслуживание двигателя" />
+          </div>
+        </div>
+        <button
+          class="car-service__arrow car-service__arrow--prev"
+          data-slider-btn="prev"
+          type="button"
+          aria-label="Предыдущий слайд"
+        >
+          <img src="img/icons/prev.svg" alt="Предыдущий слайд" />
+        </button>
+        <button
+          class="car-service__arrow car-service__arrow--next"
+          data-slider-btn="next"
+          type="button"
+          aria-label="Следующий слайд"
+        >
+          <img src="img/icons/next.svg" alt="Следующий слайд" />
+        </button>
+      </div>
+    </div>
+
+    <div class="car-service__content">
+      <div class="car-service__title-block">
+        <h2>
+          Профессиональный <br />
+          автосервис
+        </h2>
+      </div>
+      <div class="car-service__descr">
+        <p>
+          За плечами мастеров автосервиса ОСТРОВА СТО лежит 10-летний опыт
+          обслуживания автомобилей марки Лексус.
+        </p>
+        <p>
+          Мы оперативно выявим и устраним любую поломку, восстановим или заменим
+          поврежденные детали, а также проведем регулярное ТО. В нашем сервисном
+          центре есть склад с запчастями от проверенных производителей.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="prices">
+  <div class="container">
+    <div class="prices__wrapper">
+      <div class="prices__title" data-anim="fade-right">
+        <h2 class="prices__title-text">Цены</h2>
+      </div>
+      <div class="tabs-wrapper" data-anim="fade-up">
+        <div class="tabs-wrapper__tabs">
+          <div class="tabs-wrapper__tab active" data-tab="to">
+            ТО <img src="img/icons/arrow.svg" alt="" />
+          </div>
+          <div class="tabs-wrapper__tab" data-tab="diagnostics">
+            ДИАГНОСТИКА <img src="img/icons/arrow.svg" alt="" />
+          </div>
+          <div class="tabs-wrapper__tab" data-tab="engine">
+            ДВИГАТЕЛЬ <img src="img/icons/arrow.svg" alt="" />
+          </div>
+          <div class="tabs-wrapper__tab" data-tab="chassis">
+            ХОДОВАЯ <img src="img/icons/arrow.svg" alt="" />
+          </div>
+          <div class="tabs-wrapper__tab" data-tab="suspension">
+            ПОДВЕСКА <img src="img/icons/arrow.svg" alt="" />
+          </div>
+        </div>
+        <div class="tabs-wrapper__content">
+          <div class="tabs-wrapper__items">
+            <div class="tabs-wrapper__item" data-content="to">
+              <div class="tabs-wrapper__item-title">
+                <h3>Техническое обслуживание</h3>
+              </div>
+              <div class="tabs-wrapper__list">
+                <ul>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в двигателе <span>от 1 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масляного фильтра <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена воздушного фильтра <span>от 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена салонного фильтра <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена фильтра АКПП <span>от 4 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в МКПП <span>от 1 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в раздатке <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в мостах <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена тормозной жидкости <span>от 2 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена ремня ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена цепи ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена ролика натяжителя приводного ремня
+                      <span>от 1 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена помпы (замена водяного насоса)
+                      <span>от 7 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена топливного фильтра <span>от 2 800 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена свечей зажигания <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Сброс межсервисного интервала <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Чистка дроссельной заслонки <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Частичная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Полная замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена антифриза <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Экспресс-замена масла <span>от 3 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Плановое ТО <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Аппаратная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Снятие и установка защиты картера <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tabs-wrapper__item" data-content="diagnostics">
+              <div class="tabs-wrapper__item-title">
+                <h3>Компьютерная диагностика</h3>
+              </div>
+              <div class="tabs-wrapper__list">
+                <ul>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в двигателе <span>от 1 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масляного фильтра <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена воздушного фильтра <span>от 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена салонного фильтра <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена фильтра АКПП <span>от 4 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в МКПП <span>от 1 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в раздатке <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в мостах <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена тормозной жидкости <span>от 2 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена ремня ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена цепи ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена ролика натяжителя приводного ремня
+                      <span>от 1 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена помпы (замена водяного насоса)
+                      <span>от 7 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена топливного фильтра <span>от 2 800 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена свечей зажигания <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Сброс межсервисного интервала <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Чистка дроссельной заслонки <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Частичная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Полная замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена антифриза <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Экспресс-замена масла <span>от 3 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Плановое ТО <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Аппаратная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Снятие и установка защиты картера <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tabs-wrapper__item" data-content="engine">
+              <div class="tabs-wrapper__item-title">
+                <h3>Ремонт двигателя</h3>
+              </div>
+              <div class="tabs-wrapper__list">
+                <ul>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в двигателе <span>от 1 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масляного фильтра <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена воздушного фильтра <span>от 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена салонного фильтра <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена фильтра АКПП <span>от 4 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в МКПП <span>от 1 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в раздатке <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в мостах <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена тормозной жидкости <span>от 2 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена ремня ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена цепи ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена ролика натяжителя приводного ремня
+                      <span>от 1 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена помпы (замена водяного насоса)
+                      <span>от 7 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена топливного фильтра <span>от 2 800 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена свечей зажигания <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Сброс межсервисного интервала <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Чистка дроссельной заслонки <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Частичная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Полная замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена антифриза <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Экспресс-замена масла <span>от 3 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Плановое ТО <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Аппаратная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Снятие и установка защиты картера <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tabs-wrapper__item" data-content="chassis">
+              <div class="tabs-wrapper__item-title">
+                <h3>Ремонт ходовой части</h3>
+              </div>
+              <div class="tabs-wrapper__list">
+                <ul>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в двигателе <span>от 1 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масляного фильтра <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена воздушного фильтра <span>от 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена салонного фильтра <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена фильтра АКПП <span>от 4 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в МКПП <span>от 1 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в раздатке <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в мостах <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена тормозной жидкости <span>от 2 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена ремня ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена цепи ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена ролика натяжителя приводного ремня
+                      <span>от 1 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена помпы (замена водяного насоса)
+                      <span>от 7 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена топливного фильтра <span>от 2 800 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена свечей зажигания <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Сброс межсервисного интервала <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Чистка дроссельной заслонки <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Частичная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Полная замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена антифриза <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Экспресс-замена масла <span>от 3 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Плановое ТО <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Аппаратная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Снятие и установка защиты картера <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tabs-wrapper__item" data-content="suspension">
+              <div class="tabs-wrapper__item-title">
+                <h3>Диагностика и ремонт подвески</h3>
+              </div>
+              <div class="tabs-wrapper__list">
+                <ul>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в двигателе <span>от 1 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масляного фильтра <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена воздушного фильтра <span>от 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена салонного фильтра <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена фильтра АКПП <span>от 4 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в МКПП <span>от 1 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в раздатке <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена масла в мостах <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена тормозной жидкости <span>от 2 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена ремня ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена цепи ГРМ <span>от 8 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена ролика натяжителя приводного ремня
+                      <span>от 1 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Замена помпы (замена водяного насоса)
+                      <span>от 7 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена топливного фильтра <span>от 2 800 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена свечей зажигания <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Сброс межсервисного интервала <span>от 400 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена охлаждающей жидкости <span>от 2 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена приводных ремней <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Чистка дроссельной заслонки <span>от 1 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Частичная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Полная замена масла в АКПП <span>от 3 600 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Замена антифриза <span>от 1 200 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Экспресс-замена масла <span>от 3 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>Плановое ТО <span>от 2 000 р.</span></p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Аппаратная замена масла в АКПП <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                  <li class="tabs-wrapper__list-item">
+                    <p>
+                      Снятие и установка защиты картера <span>от 2 000 р.</span>
+                    </p>
+                    <button type="button" data-modal-target="callbackModal">
+                      <img src="img/icons/arrow.svg" alt="" /> Оставить заявку
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="mark" data-anim="fade-up">
+  <div class="container">
+    <div class="mark__title-mb">
+      <h2>Выберите марку вашего авто</h2>
+    </div>
+    <div class="mark__wrapper">
+      <div class="mark__inner">
+        <div class="mark__title">
+          <h2>Выберите марку вашего авто</h2>
+        </div>
+
+        <div class="mark__slider" data-brands-slider>
+          <button
+            class="mark__slider-arrow mark__slider-arrow--prev"
+            data-brands-btn="prev"
+            type="button"
+            aria-label="Предыдущая страница"
+          >
+            <img src="img/icons/arrow.svg" alt="Назад" />
+          </button>
+
+          <div class="mark__slider-viewport">
+            <div class="mark__slider-track">
+              <a
+                href="/pages/mark/audi/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Audi.png" alt="Audi" />
+                <p>Audi</p>
+              </a>
+              <a
+                href="/pages/mark/bentley/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Bentley.png" alt="Bentley" />
+                <p>Bentley</p>
+              </a>
+              <a
+                href="/pages/mark/chery/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Chery.png" alt="Chery" />
+                <p>Chery</p>
+              </a>
+              <a
+                href="/pages/mark/geely/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Geely.png" alt="Geely" />
+                <p>Geely</p>
+              </a>
+              <a
+                href="/pages/mark/haval/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Haval.png" alt="Haval" />
+                <p>Haval</p>
+              </a>
+              <a
+                href="/pages/mark/infiniti/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Infiniti.png" alt="Infiniti" />
+                <p>Infiniti</p>
+              </a>
+              <a
+                href="/pages/mark/jaguar/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Jaguar.png" alt="Jaguar" />
+                <p>Jaguar</p>
+              </a>
+              <a
+                href="/pages/mark/lamborghini/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Lamborghini.png" alt="Lamborghini" />
+                <p>Lamborghini</p>
+              </a>
+              <a
+                href="/pages/mark/land-rover/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Land.png" alt="Land Rover" />
+                <p>Land Rover</p>
+              </a>
+
+              <a
+                href="/pages/mark/audi/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Audi.png" alt="Audi" />
+                <p>Audi (2)</p>
+              </a>
+              <a
+                href="/pages/mark/bentley/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Bentley.png" alt="Bentley" />
+                <p>Bentley (2)</p>
+              </a>
+              <a
+                href="/pages/mark/chery/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Chery.png" alt="Chery" />
+                <p>Chery (2)</p>
+              </a>
+              <a
+                href="/pages/mark/geely/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Geely.png" alt="Geely" />
+                <p>Geely (2)</p>
+              </a>
+              <a
+                href="/pages/mark/haval/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Haval.png" alt="Haval" />
+                <p>Haval (2)</p>
+              </a>
+              <a
+                href="/pages/mark/infiniti/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Infiniti.png" alt="Infiniti" />
+                <p>Infiniti (2)</p>
+              </a>
+              <a
+                href="/pages/mark/jaguar/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Jaguar.png" alt="Jaguar" />
+                <p>Jaguar (2)</p>
+              </a>
+              <a
+                href="/pages/mark/lamborghini/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Lamborghini.png" alt="Lamborghini" />
+                <p>Lamborghini (2)</p>
+              </a>
+              <a
+                href="/pages/mark/land-rover/"
+                class="mark__slide-item"
+                data-brands-item
+              >
+                <img src="img/mark/Land.png" alt="Land Rover" />
+                <p>Land Rover (2)</p>
+              </a>
+            </div>
+          </div>
+
+          <button
+            class="mark__slider-arrow mark__slider-arrow--next"
+            data-brands-btn="next"
+            type="button"
+            aria-label="Следующая страница"
+          >
+            <img src="img/icons/arrow.svg" alt="Вперед" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="service">
+  <div class="container">
+    <div class="service__wrapper">
+      <div class="service__title" data-anim="fade-left">
+        <h2>Сервис (Услуги)</h2>
+      </div>
+      <div class="service__descr" data-anim="fade-right">
+        <p>
+          Мы оказываем полный спектр услуг по обслуживанию, ремонту, <br />
+          тюнингу автомобилей.
+        </p>
+      </div>
+
+      <div class="service__items" data-anim="fade-up">
+        <div class="service__item">
+          <img src="img/service/1.png" alt="Техническое обслуживание" />
+          <img src="img/service/mb1.png" alt="" />
+          <p>Техническое обслуживание</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/2.png" alt="Сход-развал" />
+          <img src="img/service/mb2.png" alt="" />
+          <p>Сход-развал</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/3.png" alt="Детейлинг" />
+          <img src="img/service/mb3.png" alt="" />
+          <p>Детейлинг</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/4.png" alt="Диагностика" />
+          <img src="img/service/mb4.png" alt="" />
+          <p>Диагностика</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/5.png" alt="Ремонт дизельных двигателей" />
+          <img src="img/service/mb5.png" alt="" />
+          <p>Ремонт дизельных двигателей</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/6.png" alt="Ремонт двигателя" />
+          <img src="img/service/mb6.png" alt="" />
+          <p>Ремонт двигателя</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/7.png" alt="Ремонт электрооборудования" />
+          <img src="img/service/mb7.png" alt="" />
+          <p>Ремонт эл. оборудования</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/8.png" alt="Ремонт ходовой" />
+          <img src="img/service/mb8.png" alt="" />
+          <p>Ремонт ходовой</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/9.png" alt="Ремонт подвески" />
+          <img src="img/service/mb9.png" alt="" />
+          <p>Ремонт подвески</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/10.png" alt="Шиномонтаж" />
+          <img src="img/service/mb10.png" alt="" />
+          <p>Шиномонтаж</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/11.png" alt="Тормозная система" />
+          <img src="img/service/mb11.png" alt="" />
+          <p>Тормозная система</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/12.png" alt="Ремонт выхлопной системы" />
+          <img src="img/service/mb12.png" alt="" />
+          <p>Ремонт выхлопной системы</p>
+        </div>
+
+        <div class="service__item">
+          <img src="img/service/13.png" alt="Ремонт трансмиссии" />
+          <img src="img/service/mb13.png" alt="" />
+          <p>Ремонт трансмиссии</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="diagnostics">
+  <div class="container">
+    <div class="diagnostics__header" data-anim="fade-up">
+      <h2>Диагностика авто</h2>
+      <p>
+        Быстро выявим проблему и предложим оптимальное решение. Используем
+        современные сканеры и фирменное ПО.
+      </p>
+    </div>
+
+    <div class="diagnostics__slider-wrapper" data-diag-slider>
+      <button
+        class="diagnostics__arrow diagnostics__arrow--left"
+        data-diag-btn="prev"
+        type="button"
+        aria-label="Назад"
+      ></button>
+
+      <div class="diagnostics__slider-viewport" data-anim="fade-up">
+        <div class="diagnostics__slider-track">
+          <div class="diagnostics__slide" data-diag-slide="0">
+            <div class="diagnostics__card">
+              <div class="diagnostics__card-image">
+                <img src="img/diagnostics/3.png" alt="Диагностика подвески" />
+              </div>
+              <div class="diagnostics__card-title">Диагностика подвески</div>
+            </div>
+            <button class="diagnostics__card-btn" type="button">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+
+          <div class="diagnostics__slide" data-diag-slide="1">
+            <div class="diagnostics__card">
+              <div class="diagnostics__card-image">
+                <img
+                  src="img/diagnostics/2011.png"
+                  alt="Компьютерная диагностика"
+                />
+              </div>
+              <div class="diagnostics__card-title">
+                Компьютерная диагностика
+              </div>
+            </div>
+            <button class="diagnostics__card-btn" type="button">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+
+          <div class="diagnostics__slide" data-diag-slide="2">
+            <div class="diagnostics__card">
+              <div class="diagnostics__card-image">
+                <img
+                  src="img/diagnostics/2012.png"
+                  alt="Диагностика перед покупкой"
+                />
+              </div>
+              <div class="diagnostics__card-title">
+                Диагностика перед покупкой
+              </div>
+            </div>
+            <button class="diagnostics__card-btn" type="button">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+
+          <div class="diagnostics__slide" data-diag-slide="3">
+            <div class="diagnostics__card">
+              <div class="diagnostics__card-image">
+                <img
+                  src="img/diagnostics/2012.png"
+                  alt="Диагностика ДВС и КПП"
+                />
+              </div>
+              <div class="diagnostics__card-title">Диагностика ДВС и КПП</div>
+            </div>
+            <button class="diagnostics__card-btn" type="button">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+
+          <div class="diagnostics__slide" data-diag-slide="4">
+            <div class="diagnostics__card">
+              <div class="diagnostics__card-image">
+                <img
+                  src="img/diagnostics/2013.png"
+                  alt="Диагностика электрики"
+                />
+              </div>
+              <div class="diagnostics__card-title">Диагностика электрики</div>
+            </div>
+            <button class="diagnostics__card-btn" type="button">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <button
+        class="diagnostics__arrow diagnostics__arrow--right"
+        data-diag-btn="next"
+        type="button"
+        aria-label="Вперед"
+      ></button>
+    </div>
+
+    <div class="diagnostics__description">
+      <p>
+        Наши мастера проводят диагностику и ремонт с использованием программного
+        обеспечения и инструментов, одобренных изготовителем. Мы всегда
+        стараемся отремонтировать неисправный элемент, прежде чем менять его на
+        новый.
+      </p>
+    </div>
+
+    <div class="diagnostics__cta-wrapper">
+      <button class="diagnostics__cta" type="button" data-modal-target="callbackModal">
+        ЗАПИСАТЬСЯ НА ДИАГНОСТИКУ
+      </button>
+    </div>
+  </div>
+</section>
+
+      <section class="promo" data-anim="fade-up">
+  <div class="container">
+    <div class="promo__header">
+      <h2 class="promo__title">Акция</h2>
+    </div>
+
+    <div class="promo__grid">
+      <div class="promo__card">
+        <div class="promo__card-image">
+          <img src="img/promo/1.png" alt="Чистка впускного коллектора" />
+        </div>
+        <div class="promo__card-content">
+          <h3 class="promo__card-title">Чистка впускного коллектора</h3>
+          <div class="promo__card-prices">
+            <span class="promo__old-price">8 990 ₽</span>
+            <span class="promo__new-price">6 990 ₽</span>
+          </div>
+          <button class="promo__btn" type="button" data-modal-target="callbackModal">Записаться</button>
+        </div>
+      </div>
+
+      <div class="promo__card">
+        <div class="promo__card-image">
+          <img src="img/promo/2.png" alt="Замена масла в АКПП" />
+        </div>
+        <div class="promo__card-content">
+          <h3 class="promo__card-title">Замена масла в АКПП</h3>
+          <div class="promo__card-prices">
+            <span class="promo__old-price">14 990 ₽</span>
+            <p>
+              <span class="promo__new-price">от 10 000 ₽</span
+              ><span class="promo__note"
+                >под ключ с <br />
+                запчастями</span
+              >
+            </p>
+          </div>
+          <button class="promo__btn" type="button" data-modal-target="callbackModal">Записаться</button>
+        </div>
+      </div>
+
+      <div class="promo__card">
+        <div class="promo__card-image">
+          <img src="img/promo/3.png" alt="Чистка дренажных отверстий" />
+        </div>
+        <div class="promo__card-content">
+          <h3 class="promo__card-title">Чистка дренажных отверстий</h3>
+          <div class="promo__card-prices">
+            <span class="promo__old-price">2 990 ₽</span>
+            <span class="promo__new-price">1 000 ₽</span>
+          </div>
+          <button class="promo__btn" type="button" data-modal-target="callbackModal">Записаться</button>
+        </div>
+      </div>
+
+      <div class="promo__card promo__card--featured">
+        <div class="promo__card-image">
+          <img src="img/promo/4.png" alt="Диагностика подвески" />
+        </div>
+        <div class="promo__card-content">
+          <h3 class="promo__card-title">Диагностика подвески</h3>
+          <div class="promo__card-prices">
+            <span class="promo__old-price">2 990 ₽</span>
+            <span class="promo__new-price promo__new-price--free"
+              >Бесплатно</span
+            >
+          </div>
+          <button class="promo__btn" type="button" data-modal-target="callbackModal">Записаться</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="about" data-anim="fade-up">
+  <div class="container">
+    <div class="about__title"><h2>О компании в цифрах</h2></div>
+    <div class="about__wrapper">
+      <div class="about__left">
+        <div class="about__left-item">
+          <h3>2010</h3>
+          <p>ГОД ОСНОВАНИЯ АВТОЦЕНТРА</p>
+        </div>
+        <div class="about__left-item">
+          <h3>1500 м²</h3>
+          <p>площадь автоцентра</p>
+        </div>
+        <div class="about__left-item">
+          <h3>>100 000</h3>
+          <p>наименований запчастей <br />на складе в наличии</p>
+        </div>
+      </div>
+      <div class="about__right">
+        <div class="about__right-item">
+          <h3>60</h3>
+          <p>сотрудников в штате</p>
+        </div>
+        <div class="about__right-item">
+          <h3>14</h3>
+          <p>подъемников в работе</p>
+        </div>
+        <div class="about__right-item">
+          <h3>100%</h3>
+          <p>
+            сотрудников имеют <br />
+            более 5 лет опыта
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="form" data-anim="fade-up">
+  <div class="container">
+    <div class="form__wrapper">
+      <div class="form__left">
+        <h2>
+          Доверьте
+          <span>своё</span> <br />
+          <span>авто</span> <br />
+          профессионалам
+        </h2>
+
+        <ul>
+          <li>Ремонт любой сложности</li>
+          <li>Техническое обслуживание</li>
+          <li>Любые запчасти в наличии</li>
+          <li>Возможность срочной записи</li>
+        </ul>
+      </div>
+      <div class="form__right">
+        <form action="#" class="form__form" data-contact-form novalidate>
+          <div class="form__form-title">
+            <h3>Записаться на СТО</h3>
+            <p>Оставить заявку</p>
+          </div>
+          <div class="form__form-inputs">
+            <div class="form__form-input">
+              <p>Введите телефон</p>
+              <input
+                type="tel"
+                data-contact-phone
+                placeholder="+7 (___) ___ - __ - __"
+                autocomplete="tel"
+                inputmode="numeric"
+              />
+            </div>
+
+            <div class="form__form-select">
+              <p>выберите марку</p>
+              <select name="cars" id="cars">
+                <option value="Другое">Другое</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="mercedes">Mercedes</option>
+                <option value="audi">Audi</option>
+              </select>
+              <span>по адресу проспект Ленина, 20 <br />(Метро)</span>
+            </div>
+          </div>
+          <button type="submit" data-contact-submit>ОТПРАВИТЬ ЗАЯВКУ</button>
+          <div class="form__success-msg" data-contact-success>
+            Заявка успешно отправлена! Скоро мы свяжемся с вами.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="works">
+  <div class="container">
+    <h2 class="works__title" data-anim="fade-right">Примеры работ</h2>
+
+    <div class="works__slider" data-works-slider>
+      <button
+        class="works__arrow works__arrow--prev"
+        data-works-btn="prev"
+        type="button"
+        aria-label="Назад"
+      ></button>
+
+      <div class="works__track" data-works-track data-anim="fade-up">
+        <div class="works__card" data-works-slide>
+          <div class="works__card-image">
+            <img src="img/works/1.png" alt="Замена приводного ремня Лексус" />
+          </div>
+          <div class="works__card-content">
+            <div class="works__card-header">
+              <h3 class="works__card-title">Замена приводного ремня Лексус</h3>
+            </div>
+
+            <p class="works__card-meta">Год: 2017</p>
+
+            <p class="works__card-note">
+              <span>Это важно:</span> Практически при любом визите на сервис мы
+              осматриваем подвеску автомобиля.
+            </p>
+
+            <button class="works__card-btn" type="button">
+              ОТЧЕТ О ПРОЦЕССЕ РЕМОНТА
+            </button>
+          </div>
+        </div>
+
+        <div class="works__card" data-works-slide>
+          <div class="works__card-image">
+            <img src="img/works/1.png" alt="Замена приводного ремня Лексус" />
+          </div>
+          <div class="works__card-content">
+            <div class="works__card-header">
+              <h3 class="works__card-title">Замена приводного ремня Лексус</h3>
+            </div>
+            <p class="works__card-meta">Год: 2019</p>
+            <p class="works__card-note">
+              <span>Это важно:</span> Практически при любом визите на сервис мы
+              осматриваем подвеску автомобиля.
+            </p>
+            <button class="works__card-btn" type="button">
+              ОТЧЕТ О ПРОЦЕССЕ РЕМОНТА
+            </button>
+          </div>
+        </div>
+
+        <div class="works__card" data-works-slide>
+          <div class="works__card-image">
+            <img src="img/works/1.png" alt="Замена приводного ремня Лексус" />
+          </div>
+          <div class="works__card-content">
+            <div class="works__card-header">
+              <h3 class="works__card-title">Замена приводного ремня Лексус</h3>
+            </div>
+            <p class="works__card-meta">Год: 2020</p>
+            <p class="works__card-note">
+              <span>Это важно:</span> Практически при любом визите на сервис мы
+              осматриваем подвеску автомобиля.
+            </p>
+            <button class="works__card-btn" type="button">
+              ОТЧЕТ О ПРОЦЕССЕ РЕМОНТА
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <button
+        class="works__arrow works__arrow--next"
+        data-works-btn="next"
+        type="button"
+        aria-label="Вперед"
+      ></button>
+
+      <div class="works__dots" data-works-dots></div>
+    </div>
+  </div>
+</section>
+
+      <section class="team" aria-label="Наша команда" aria-live="polite">
+  <div class="container">
+    <div class="team__title" data-anim="fade-left">
+      <h2>Команда</h2>
+    </div>
+    <div class="team__subtitle" data-anim="fade-up">
+      <p>
+        Профессионалы с многолетним опытом работы, готовые решить любую задачу
+        вашего авто
+      </p>
+    </div>
+
+    <div class="team__slider" data-team-slider data-anim="fade-up">
+      <div class="team__viewport">
+        <div class="team__track" data-team-track>
+          <article class="team__card" data-team-slide>
+            <div class="team__card-photo">
+              <svg
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#a0a0a0"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <div class="team__card-info">
+              <h3 class="team__card-name">Александр Иванов</h3>
+              <p class="team__card-role">Главный механик</p>
+              <p class="team__card-exp">Опыт: 15 лет</p>
+            </div>
+          </article>
+
+          <article class="team__card" data-team-slide>
+            <div class="team__card-photo">
+              <svg
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#a0a0a0"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <div class="team__card-info">
+              <h3 class="team__card-name">Михаил Петров</h3>
+              <p class="team__card-role">Автоэлектрик-диагност</p>
+              <p class="team__card-exp">Опыт: 12 лет</p>
+            </div>
+          </article>
+
+          <article class="team__card" data-team-slide>
+            <div class="team__card-photo">
+              <svg
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#a0a0a0"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <div class="team__card-info">
+              <h3 class="team__card-name">Дмитрий Смирнов</h3>
+              <p class="team__card-role">Специалист по АКПП</p>
+              <p class="team__card-exp">Опыт: 9 лет</p>
+            </div>
+          </article>
+
+          <article class="team__card" data-team-slide>
+            <div class="team__card-photo">
+              <svg
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#a0a0a0"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <div class="team__card-info">
+              <h3 class="team__card-name">Сергей Волков</h3>
+              <p class="team__card-role">Мастер-приемщик</p>
+              <p class="team__card-exp">Опыт: 10 лет</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="team__controls">
+        <button
+          class="team__btn team__btn--prev"
+          data-team-prev
+          aria-label="Предыдущий сотрудник"
+        ></button>
+        <div class="team__dots" data-team-dots></div>
+        <button
+          class="team__btn team__btn--next"
+          data-team-next
+          aria-label="Следующий сотрудник"
+        ></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="contact-us" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-us__wrapper">
+      <div class="contact-us__info" data-anim="fade-right">
+        <h2 id="contact-heading" class="contact-us__title">
+          ОСТАЛИСЬ<br /><span>ВОПРОСЫ?</span>
+        </h2>
+        <p class="contact-us__description">
+          Получите БЕСПЛАТНУЮ консультацию <br />
+          специалиста прямо сейчас.
+        </p>
+
+        <div class="contact-us__specialist">
+          <div class="contact-us__avatar">
+            <svg
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#a0a0a0"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="contact-us__spec-details">
+            <p class="contact-us__spec-name">Ильдар</p>
+            <p class="contact-us__spec-role">Специалист ОСТРОВА СТО</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-us__form-wrapper" data-anim="fade-left">
+        <div class="contact-us__form-header">
+          <h3 class="contact-us__form-title">Свяжитесь с нами</h3>
+          <p class="contact-us__form-subtitle">
+            Оставьте заявку или звоните по <br />
+            <a href="tel:+78120000000">+7 (812) 000-00-00</a>
+          </p>
+        </div>
+
+        <form class="contact-us__form" data-contact-form novalidate>
+          <label class="contact-us__label">
+            <span class="contact-us__label-text">ВВЕДИТЕ ТЕЛЕФОН</span>
+            <input
+              type="tel"
+              class="contact-us__input"
+              data-contact-phone
+              placeholder="+7 (___) ___ - __ - __"
+              autocomplete="tel"
+              inputmode="numeric"
+              required
+            />
+            <span class="contact-us__error-msg"
+              >Введите корректный номер телефона (11 цифр)</span
+            >
+          </label>
+
+          <label class="contact-us__label">
+            <span class="contact-us__label-text">ВЫБЕРИТЕ МАРКУ</span>
+            <div class="contact-us__select-wrapper">
+              <select class="contact-us__select" name="car_brand">
+                <option value="Другое" selected>Другое</option>
+                <option value="Audi">Audi</option>
+                <option value="BMW">BMW</option>
+                <option value="Mercedes">Mercedes-Benz</option>
+                <option value="Toyota">Toyota</option>
+              </select>
+            </div>
+          </label>
+
+          <button type="submit" class="contact-us__submit" data-contact-submit>
+            ОТПРАВИТЬ ЗАЯВКУ
+          </button>
+          <div class="contact-us__success-msg" data-contact-success>
+            Заявка успешно отправлена! Скоро мы свяжемся с вами.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="exit-intent">
+  <div class="container">
+    <div class="exit-intent__title" data-anim="fade-left"><h2>Не спешите уходить!</h2></div>
+    <div class="exit-intent__wrapper" data-anim="fade-up">
+      <div class="exit-intent__top">
+        <p>
+          Автосервис ОСТРОВА СТО - <br />
+          качественный ремонт автомобиля
+        </p>
+      </div>
+      <div class="exit-intent__title-form">
+        <h3>
+          Запишитесь на бесплатную <br />
+          диагностику:
+        </h3>
+      </div>
+
+      <form action="#" class="exit-intent__form" data-contact-form novalidate>
+        <div class="exit-intent__wrapper-input">
+          <div class="form__form-input">
+            <input
+              type="tel"
+              data-contact-phone
+              placeholder="+7 (___) ___ - __ - __"
+              autocomplete="tel"
+              inputmode="numeric"
+            />
+          </div>
+          <button type="submit" data-contact-submit>ОТПРАВИТЬ ЗАЯВКУ</button>
+        </div>
+        <p class="exit-intent__address">
+          по адресу проспект Ленина, 20 (Метро)
+        </p>
+        <label class="exit-intent__checkbox-wrapper">
+          <input type="checkbox" checked />
+          <span class="checkmark"></span>
+          Я даю согласие на обработку персональных данных.
+        </label>
+      </form>
+
+      <div class="exit-intent__bottom">
+        <div class="exit-intent__left">
+          <p>
+            Сохраните наш сайт, <br />
+            чтобы его не потерять <br />
+            (нажмите сочетание клавишь)
+          </p>
+          <span>Ctrl+D</span>
+        </div>
+        <div class="exit-intent__right">
+          <button>
+            <img src="img/exit-intent/icon.png" alt="" />
+            <span>Закладка <br /> добавлена</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="contacts">
+  <div class="container">
+    <div class="contacts__wrapper">
+      <div class="contacts__card" data-contacts-anim data-anim="fade-right">
+        <img class="contacts__decor-pin" src="img/contacts/bg.png" alt="" />
+
+        <h2 class="contacts__title">Контакты</h2>
+
+        <div class="contacts__list">
+          <div
+            class="contacts__item contacts__item--clickable"
+            data-contacts-copy="проспект Ленина, 20"
+            title="Нажмите, чтобы скопировать"
+          >
+            <div class="contacts__icon">
+              <img src="img/contacts/3.png" alt="" />
+            </div>
+            <div class="contacts__info">
+              <div class="contacts__company">ОСТРОВА СТО</div>
+              <div class="contacts__address">проспект Ленина, 20</div>
+              <div class="contacts__metro">
+                <img src="img/header/m.png" alt="" />
+                Метро Ленинский проспект
+              </div>
+              <a href="tel:+78120000000" class="contacts__link"
+                >+7 (812) 000-00-00</a
+              >
+            </div>
+          </div>
+
+          <div class="contacts__item">
+            <div class="contacts__icon">
+              <img src="img/contacts/2.png" alt="" />
+            </div>
+            <div class="contacts__info">
+              <div class="contacts__label">E-mail</div>
+              <a href="mailto:info@sto.ru" class="contacts__link"
+                >info@sto.ru</a
+              >
+            </div>
+          </div>
+
+          <div class="contacts__item">
+            <div class="contacts__icon">
+              <img src="img/contacts/1.png" alt="" />
+            </div>
+            <div class="contacts__info">
+              <div class="contacts__label">Режим работы</div>
+              <div class="contacts__text">Ежедневно<br />с 09:00 до 21:00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="contacts__map-container"
+        data-contacts-anim
+        data-anim="fade-left"
+      >
+        <div class="contacts__map-border">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?um=constructor%3A7bc46266daf86446186c3bfafb28fb6f2dfff64f8d90674b701dcdc20c66a5aa&amp;source=constructor"
+            width="100%"
+            height="100%"
+            frameborder="0"
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="footer__wrapper">
+      <div class="footer__left">
+        <div class="footer__logo">
+          <a href="#">
+            <img src="img/header/logo-mb.png" alt="" />
+          </a>
+        </div>
+        <div class="footer__sub">
+          <p>
+            Специализированный <br />
+            автосервис
+          </p>
+        </div>
+      </div>
+      <div class="footer__right">
+        <p>
+          © 2024 / Все права защищены <br />
+          Не является публичной офертой
+        </p>
+        <div class="footer__social">
+          <p>Мы в соц. сетях: <br> Карта сайта</p>
+          <img src="img/footer/vk.png" alt="" />
+          <img src="img/footer/youtube.png" alt="" />
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <div
+  class="modal-overlay"
+  id="callbackModal"
+  aria-hidden="true"
+  role="dialog"
+  aria-modal="true"
+>
+  <div class="modal-callback">
+    <button
+      class="modal-callback__close"
+      data-modal-close
+      aria-label="Закрыть окно"
+    >
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M18 6L6 18M6 6L18 18"
+          stroke="#ffffff"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <div class="modal-callback__decor">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M50 15C52.5 15 54.5 13 54.5 10.5V5.5C54.5 3 52.5 1 50 1C47.5 1 45.5 3 45.5 5.5V10.5C45.5 13 47.5 15 50 15ZM85 50C85 47.5 87 45.5 89.5 45.5H94.5C97 45.5 99 47.5 99 50C99 52.5 97 54.5 94.5 54.5H89.5C87 54.5 85 52.5 85 50ZM50 85C47.5 85 45.5 87 45.5 89.5V94.5C45.5 97 47.5 99 50 99C52.5 99 54.5 97 54.5 94.5V89.5C54.5 87 52.5 85 50 85ZM15 50C15 52.5 13 54.5 10.5 54.5H5.5C3 54.5 1 52.5 1 50C1 47.5 3 45.5 5.5 45.5H10.5C13 45.5 15 47.5 15 50ZM74.7 25.3C73 27 73 29.8 74.7 31.5C76.4 33.2 79.2 33.2 80.9 31.5L84.4 28C86.1 26.3 86.1 23.5 84.4 21.8C82.7 20.1 79.9 20.1 78.2 21.8L74.7 25.3ZM25.3 74.7C27 73 29.8 73 31.5 74.7C33.2 76.4 33.2 79.2 31.5 80.9L28 84.4C26.3 86.1 23.5 86.1 21.8 84.4C20.1 82.7 20.1 79.9 21.8 78.2L25.3 74.7ZM25.3 25.3L21.8 28C20.1 29.7 20.1 32.5 21.8 34.2C23.5 35.9 26.3 35.9 28 34.2L31.5 30.7C33.2 29 33.2 26.2 31.5 24.5C29.8 22.8 27 22.8 25.3 24.5H25.3ZM74.7 74.7L78.2 78.2C79.9 79.9 82.7 79.9 84.4 78.2C86.1 76.5 86.1 73.7 84.4 72L80.9 68.5C79.2 66.8 76.4 66.8 74.7 68.5C73 70.2 73 73 74.7 74.7V74.7ZM50 30C39 30 30 39 30 50C30 61 39 70 50 70C61 70 70 61 70 50C70 39 61 30 50 30ZM50 62C43.4 62 38 56.6 38 50C38 43.4 43.4 38 50 38C56.6 38 62 43.4 62 50C62 56.6 56.6 62 50 62Z"
+          fill="rgba(0, 240, 255, 0.15)"
+        />
+      </svg>
+    </div>
+
+    <div class="modal-callback__content">
+      <h2 class="modal-callback__title">Записаться на СТО</h2>
+
+      <form class="modal-callback__form" data-modal-form novalidate>
+        <label class="modal-callback__label">
+          <span class="modal-callback__label-text">ВВЕДИТЕ ТЕЛЕФОН</span>
+          <input
+            type="tel"
+            class="modal-callback__input"
+            data-modal-phone
+            placeholder="+7 (___) ___ - __ - __"
+            autocomplete="tel"
+            inputmode="numeric"
+            required
+          />
+          <span class="modal-callback__error">Номер введен некорректно</span>
+        </label>
+
+        <label class="modal-callback__label">
+          <span class="modal-callback__label-text">ВЫБЕРИТЕ МАРКУ</span>
+          <div class="modal-callback__select-wrapper">
+            <select class="modal-callback__select" name="car_brand">
+              <option value="Другое" selected>Другое</option>
+              <option value="Audi">Audi</option>
+              <option value="BMW">BMW</option>
+              <option value="Mercedes">Mercedes</option>
+              <option value="Lexus">Lexus</option>
+            </select>
+          </div>
+        </label>
+
+        <button type="submit" class="modal-callback__submit">
+          ЗАПИСАТЬСЯ СЕЙЧАС
+        </button>
+      </form>
+
+      <div class="modal-callback__success" data-modal-success>
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M20 6L9 17L4 12"
+            stroke="#1af8ed"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <p>
+          Заявка успешно отправлена!<br />Мы свяжемся с вами в ближайшее время.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="js/mask.min.js"></script>
+    <script src="js/main.min.js"></script>
+  </body>
+</html>
